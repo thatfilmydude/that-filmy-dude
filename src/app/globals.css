@@ -1,4 +1,4 @@
-﻿@import "tailwindcss";
+@import "tailwindcss";
 
 @theme inline {
   --color-backdrop: #120E0F;
@@ -234,7 +234,7 @@ html{scroll-behavior:smooth}
 .tfd-cl:hover,.tfd-lead:hover .tfd-cl{transform:rotate(0deg) translateY(-8px) scale(1.02);box-shadow:0 30px 50px -16px rgba(0,0,0,.9)}
 .tfd-cl .tape{position:absolute;top:-13px;left:50%;width:92px;height:26px;margin-left:-46px;background:rgba(232,179,76,.8);transform:rotate(-3deg);box-shadow:0 2px 4px rgba(0,0,0,.25)}
 .tfd-cl .img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#241A1D}
-.tfd-cl .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.35) sepia(.25) contrast(1.05);transition:filter .6s,transform .8s}
+.tfd-cl .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:grayscale(.35) sepia(.25) contrast(1.05);transition:filter .6s,transform .8s}
 .tfd-cl:hover .img img,.tfd-lead:hover .img img{filter:none;transform:scale(1.04)}
 .tfd-cl .fb{position:absolute;inset:0;display:flex;align-items:flex-end;padding:1rem;background:linear-gradient(135deg,var(--color-branddark),#341018 60%,#1b1416)}
 .tfd-cl .fb span{font-style:italic;font-size:1.2rem;line-height:1.2;color:rgba(242,232,221,.9)}
