@@ -70,7 +70,7 @@ export default async function BlogPage({ params }) {
           <Link href="/articles" className="inline-block font-mono text-[11px] tracking-widest uppercase text-gold/80 hover:text-gold transition mb-8">&larr; Back to Blogs</Link>
 
           {coverUrl ? (
-            <img src={coverUrl} alt={post.title} className="w-full aspect-video object-cover rounded-lg border border-cream/10 mb-8" />
+            <img src={coverUrl} alt={post.title} className="w-full h-auto max-h-[70vh] object-contain rounded-lg border border-cream/10 bg-black/30 mb-8" />
           ) : null}
 
           <span className="block font-mono text-[11px] tracking-widest uppercase text-muted mb-3">{post.kicker}</span>
