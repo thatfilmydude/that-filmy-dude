@@ -61,11 +61,17 @@ export default async function BlogPage({ params }) {
   const post = await getPost(slug);
   if (!post) notFound();
 
+  const coverUrl = getCoverUrl(post);
+
   return (
     <main className="min-h-screen bg-backdrop">
       <div className="max-w-3xl mx-auto px-8 md:px-0">
         <div className="pt-10 pb-8">
           <Link href="/articles" className="inline-block font-mono text-[11px] tracking-widest uppercase text-gold/80 hover:text-gold transition mb-8">&larr; Back to Blogs</Link>
+
+          {coverUrl ? (
+            <img src={coverUrl} alt={post.title} className="w-full aspect-video object-cover rounded-lg border border-cream/10 mb-8" />
+          ) : null}
 
           <span className="block font-mono text-[11px] tracking-widest uppercase text-muted mb-3">{post.kicker}</span>
           <h1 className="font-body italic font-semibold text-3xl sm:text-5xl text-cream leading-tight mb-6">{post.title}</h1>
