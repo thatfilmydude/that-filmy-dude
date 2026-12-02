@@ -78,7 +78,6 @@ export default function ArticleBoard({ items }) {
               </div>
             </div>
             <div className="lead-tx">
-              <span className="tfd-kick">{sort === "old" ? "From the archive" : "Front page"}</span>
               <h2 className="tfd-h2 text-cream mt-4 mb-5" style={{ fontSize: "clamp(2.4rem,4.6vw,4rem)" }}>{lead.title}</h2>
               {lead.excerpt ? <p className="italic text-xl text-cream/80 leading-snug max-w-[40ch] mb-7">{lead.excerpt}</p> : null}
               <span className="tfd-btn tfd-btn-r">Read it</span>

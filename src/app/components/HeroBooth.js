@@ -64,7 +64,6 @@ export default function HeroBooth() {
 
       <div className="relative z-[2] max-w-[1240px] mx-auto px-5 md:px-8 grid md:grid-cols-[1.1fr_.9fr] gap-10 items-center min-h-[660px] pb-24">
         <div>
-          <span className="tfd-kick">Now showing, opinions uncut</span>
           <h1 className="font-display text-[clamp(4rem,9vw,8rem)] leading-[.9] text-cream mt-4">
             REEL TALK,<br /><span className="text-gold">NO FILTER</span>
           </h1>

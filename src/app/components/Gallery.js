@@ -1,4 +1,4 @@
-﻿import GalleryTabs from "./GalleryTabs";
+import GalleryTabs from "./GalleryTabs";
 import LightTable from "./LightTable";
 
 function getImageUrls(photo) {
@@ -60,7 +60,6 @@ export default async function Gallery() {
   return (
     <section id="gallery" className="px-8 md:px-16 py-24">
       <div className="border-b border-cream/10 pb-5 mb-12">
-        <span className="block font-mono text-xs tracking-[0.2em] uppercase text-gold mb-2">Frame By Frame</span>
         <h2 className="font-display text-4xl md:text-5xl text-cream">Galleries</h2>
       </div>
       <LightTable images={tableImages} />

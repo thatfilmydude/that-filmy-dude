@@ -1,4 +1,4 @@
-﻿import BlogEntry from "./BlogEntry";
+import BlogEntry from "./BlogEntry";
 
 async function getPosts() {
   try {
@@ -23,7 +23,6 @@ export default async function Blogs() {
     <section id="blogs" className="px-8 md:px-16 py-24">
       <div className="flex items-end justify-between border-b border-cream/10 pb-5 mb-12 flex-wrap gap-4">
         <div>
-          <span className="block font-mono text-xs tracking-[0.2em] uppercase text-gold mb-2">Off The Record</span>
           <h2 className="font-display text-4xl md:text-5xl text-cream">Blogs</h2>
         </div>
       </div>

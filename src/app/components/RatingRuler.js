@@ -44,7 +44,6 @@ export default function RatingRuler({ reviews }) {
   return (
     <section id="scale" className="bg-surface border-y border-cream/10 py-20 overflow-x-clip" aria-label="Rating scale">
       <div className="max-w-[1240px] mx-auto px-5 md:px-8">
-        <span className="tfd-kick">Where they land</span>
         <h2 className="tfd-h2 text-cream mt-3" style={{ fontSize: "clamp(2.8rem,6.4vw,5.6rem)" }}>ONE LINE, EVERY VERDICT</h2>
         <p className="italic text-lg text-cream/80 mt-4 max-w-[48ch]">Drag the needle to the rating you are in the mood for. The closest review lights up.</p>
 

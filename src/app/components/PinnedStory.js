@@ -33,7 +33,6 @@ export default function PinnedStory({ items }) {
       <div className="tfd-pin">
         <div className="w-full max-w-[1240px] mx-auto px-5 md:px-8 tfd-sg">
           <div className="tfd-sl">
-            <span className="tfd-kick">Just published</span>
             <p className="font-display text-5xl leading-[.9] text-cream mt-3 mb-6">LATEST</p>
             <div className="tfd-chaps">
               {items.map(function (it, i) {

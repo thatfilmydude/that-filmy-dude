@@ -46,7 +46,6 @@ export default function LightTable({ images }) {
 
   return (
     <div className="mb-14">
-      <span className="tfd-kick">On the table</span>
       <h3 className="tfd-h2 text-cream mt-3" style={{ fontSize: "clamp(2.2rem,4.4vw,3.6rem)" }}>THE LIGHT TABLE</h3>
       <p className="italic text-lg text-cream/80 mt-3 max-w-[48ch]">Stills from the shoots. Drag them around, tap one to see it big.</p>
       <div ref={board} className="tfd-board">

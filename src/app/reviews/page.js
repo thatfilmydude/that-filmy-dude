@@ -49,7 +49,6 @@ export default async function AllReviews() {
       <Header />
       <main className="min-h-screen bg-backdrop pt-[150px] pb-24">
         <div className="max-w-[1240px] mx-auto px-5 md:px-8">
-          <span className="tfd-kick">Every verdict</span>
           <h1 className="tfd-h2 text-cream mt-3 mb-4" style={{ fontSize: "clamp(3.2rem,8vw,7rem)" }}>ALL REVIEWS</h1>
           <p className="italic text-xl text-cream/80 max-w-[46ch] leading-snug mb-12">Every film we have reviewed{items.length > 0 ? ", " + items.length + " so far, averaging " + avg + " out of 5" : ""}. Hover a poster for the verdict, or light up the rating bars to see only the best.</p>
           {items.length === 0 ? (
