@@ -7,8 +7,7 @@ import TicketForm from "./components/TicketForm";
 import Latest from "./components/Latest";
 import Reviews from "./components/Reviews";
 import Stories from "./components/Stories";
-import YoutubeFeed from "./components/YoutubeFeed";
-import InstagramFeed from "./components/InstagramFeed";
+import SocialLanes from "./components/SocialLanes";
 import Footer from "./components/Footer";
 import SectionSkeleton from "./components/SectionSkeleton";
 
@@ -41,10 +40,7 @@ export default function Home() {
         <Stories />
       </Suspense>
       <Suspense fallback={<SectionSkeleton />}>
-        <YoutubeFeed />
-      </Suspense>
-      <Suspense fallback={<SectionSkeleton />}>
-        <InstagramFeed />
+        <SocialLanes />
       </Suspense>
       <TicketForm />
       <Footer />
