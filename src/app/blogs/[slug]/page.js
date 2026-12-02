@@ -73,7 +73,6 @@ export default async function BlogPage({ params }) {
             <img src={coverUrl} alt={post.title} className="w-full h-auto max-h-[70vh] object-contain rounded-lg border border-cream/10 bg-black/30 mb-8" />
           ) : null}
 
-          <span className="block font-mono text-[11px] tracking-widest uppercase text-muted mb-3">{post.kicker}</span>
           <h1 className="font-body italic font-semibold text-3xl sm:text-5xl text-cream leading-tight mb-6">{post.title}</h1>
           <span className="font-mono text-[11px] text-muted tracking-widest uppercase">By {post.author}</span>
         </div>

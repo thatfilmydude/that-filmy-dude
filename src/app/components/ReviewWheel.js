@@ -43,7 +43,6 @@ export default function ReviewWheel({ reviews }) {
       <div className="max-w-[1240px] mx-auto px-5 md:px-8">
         <div className="flex justify-between items-end gap-4 flex-wrap">
           <div>
-            <span className="tfd-kick">Browse by poster</span>
             <h2 className="tfd-h2 text-cream mt-3" style={{ fontSize: "clamp(2.8rem,6.4vw,5.6rem)" }}>LATEST REVIEWS</h2>
           </div>
           <p className="italic text-lg text-cream/80 max-w-[36ch]">Drag the posters, use the arrows, or tap one to see its rating and verdict.</p>
@@ -119,7 +118,6 @@ function Sheet({ r, onClose }) {
       <div className="grid md:grid-cols-[.8fr_1fr] gap-10 items-center max-w-[1000px] w-full">
         <div className="aspect-[2/3] w-full max-w-[360px] justify-self-center rounded-lg shadow-2xl border border-cream/15" style={r.posterUrl ? { background: 'url("' + r.posterUrl + '") center/cover' } : { background: "linear-gradient(160deg,#7A1113,#241A1D)" }} />
         <div>
-          <span className="tfd-kick">Review{r.genre ? " · " + r.genre : ""}</span>
           <h3 className="tfd-h2 text-cream mt-3" style={{ fontSize: "clamp(2.6rem,6vw,5rem)" }}>{filmName(r.title).toUpperCase()}</h3>
           <div className="flex items-center gap-4 my-5">
             <svg width="104" height="104" viewBox="0 0 104 104" style={{ transform: "rotate(-90deg)" }} aria-hidden="true"><circle cx="52" cy="52" r="46" fill="none" stroke="rgba(242,232,221,.14)" strokeWidth="8" /><circle cx="52" cy="52" r="46" fill="none" stroke="#E8B34C" strokeWidth="8" strokeLinecap="round" strokeDasharray="289" strokeDashoffset={289 - (val / 5) * 289} /></svg>

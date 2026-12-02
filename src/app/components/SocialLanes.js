@@ -120,8 +120,7 @@ export default async function SocialLanes() {
 
       <div className="px-8 md:px-16 flex flex-wrap items-end justify-between gap-6 border-b border-cream/10 pb-5 mb-10">
         <div>
-          <span className="block font-mono text-xs tracking-[0.2em] uppercase text-gold mb-2">Now Screening</span>
-          <h2 className="font-display text-4xl md:text-5xl text-cream">Two Feeds, One Screen</h2>
+          <h2 className="font-display text-4xl md:text-5xl text-cream">Now Screening</h2>
         </div>
         <div className="flex flex-wrap gap-3">
           {videos.length > 0 ? (

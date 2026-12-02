@@ -23,7 +23,6 @@ export default async function Stories() {
       <span id="news" />
       <div className="flex items-end justify-between border-b border-cream/10 pb-5 mb-12 flex-wrap gap-4">
         <div>
-          <span className="block font-mono text-xs tracking-[0.2em] uppercase text-gold mb-2">The Wire</span>
           <h2 className="font-display text-4xl md:text-5xl text-cream">Stories</h2>
         </div>
       </div>

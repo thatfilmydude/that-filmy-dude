@@ -48,7 +48,6 @@ export default async function Articles() {
     <section id="articles" className="px-8 md:px-16 py-24 bg-paper border-y border-black/10">
       <div className="flex items-end justify-between border-b border-black/15 pb-5 mb-12 flex-wrap gap-4">
         <div>
-          <span className="block font-mono text-xs tracking-[0.2em] uppercase text-branddark mb-2">Deep Focus</span>
           <h2 className="font-display text-4xl md:text-5xl text-[#1C1416]">Articles</h2>
         </div>
       </div>

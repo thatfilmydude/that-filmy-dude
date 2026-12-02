@@ -30,7 +30,6 @@ export default function Doors({ doors }) {
   return (
     <section className="py-24" aria-label="Explore the site" ref={root}>
       <div className="max-w-[1240px] mx-auto px-5 md:px-8">
-        <span className="tfd-kick">Explore</span>
         <h2 className="tfd-h2 text-cream mt-3" style={{ fontSize: "clamp(2.8rem,6.4vw,5.6rem)" }}>PICK A SCREEN</h2>
         <div className="tfd-scr-row">
           {doors.map(function (d, i) {

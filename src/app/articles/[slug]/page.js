@@ -73,7 +73,6 @@ export default async function ArticlePage({ params }) {
             <img src={coverUrl} alt={post.title} className="w-full aspect-video object-cover rounded-lg border border-black/10 mb-8" />
           ) : null}
 
-          <span className="block font-mono text-xs tracking-[0.2em] uppercase text-branddark mb-3">{post.kicker}</span>
           <h1 className="font-display text-3xl sm:text-5xl text-[#1C1416] leading-[0.98] mb-6">{post.title}</h1>
           <span className="font-mono text-[11px] text-[#1C1416]/50 tracking-widest uppercase">{post.readTime} - By {post.author}</span>
         </div>

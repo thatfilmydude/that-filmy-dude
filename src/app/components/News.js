@@ -1,4 +1,4 @@
-﻿function formatDate(dateStr) {
+function formatDate(dateStr) {
   const d = new Date(dateStr);
   const months = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
   return months[d.getMonth()] + " " + d.getDate();
@@ -35,7 +35,6 @@ export default async function News() {
     <section id="news" className="px-8 md:px-16 py-24 bg-surface border-y border-cream/10">
       <div className="flex items-end justify-between border-b border-cream/10 pb-5 mb-12 flex-wrap gap-4">
         <div>
-          <span className="block font-mono text-xs tracking-[0.2em] uppercase text-gold mb-2">The Wire</span>
           <h2 className="font-display text-4xl md:text-5xl text-cream">Fresh Off The Set</h2>
         </div>
       </div>

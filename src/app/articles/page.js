@@ -45,7 +45,6 @@ export default async function AllArticles() {
       <Header />
       <main className="min-h-screen bg-backdrop pt-[150px] pb-24">
         <div className="max-w-[1240px] mx-auto px-5 md:px-8">
-          <span className="tfd-kick">Read more</span>
           <h1 className="tfd-h2 text-cream mt-3 mb-4" style={{ fontSize: "clamp(3.2rem,8vw,7rem)" }}>ALL ARTICLES</h1>
           <p className="italic text-xl text-cream/80 max-w-[46ch] leading-snug mb-12">Lists, explainers, opinions and what to watch this month.</p>
           {items.length === 0 ? (
