@@ -2,7 +2,7 @@ async function getReviews() {
   try {
     const res = await fetch(process.env.STRAPI_URL + "/api/reviews?sort=publishedAt:desc&pagination[limit]=5", {
       headers: { Authorization: "Bearer " + process.env.STRAPI_API_TOKEN },
-      next: { revalidate: 60 },
+      next: { revalidate: 600 },
     });
     if (!res.ok) return [];
     const json = await res.json();
@@ -16,7 +16,7 @@ async function getPosts() {
   try {
     const res = await fetch(process.env.STRAPI_URL + "/api/posts?sort=publishedAt:desc&pagination[limit]=5", {
       headers: { Authorization: "Bearer " + process.env.STRAPI_API_TOKEN },
-      next: { revalidate: 60 },
+      next: { revalidate: 600 },
     });
     if (!res.ok) return [];
     const json = await res.json();

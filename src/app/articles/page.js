@@ -13,7 +13,7 @@ async function getPosts() {
   try {
     const res = await fetch(process.env.STRAPI_URL + "/api/posts?populate=*&sort=publishedAt:desc&pagination[pageSize]=100", {
       headers: { Authorization: "Bearer " + process.env.STRAPI_API_TOKEN },
-      next: { revalidate: 60 },
+      next: { revalidate: 600 },
     });
     if (!res.ok) return [];
     const json = await res.json();

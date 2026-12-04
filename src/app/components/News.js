@@ -17,7 +17,7 @@ async function getNews() {
   try {
     const res = await fetch(process.env.STRAPI_URL + "/api/posts?filters[category][$eq]=News&sort=createdAt:desc&pagination[limit]=8&populate=*", {
       headers: { Authorization: "Bearer " + process.env.STRAPI_API_TOKEN },
-      next: { revalidate: 60 },
+      next: { revalidate: 600 },
     });
     if (!res.ok) return [];
     const json = await res.json();

@@ -5,7 +5,7 @@ export async function getReviewList(limit) {
   try {
     const res = await fetch(process.env.STRAPI_URL + "/api/reviews?populate=*&sort=publishedAt:desc&pagination[limit]=" + (limit || 8), {
       headers: { Authorization: "Bearer " + process.env.STRAPI_API_TOKEN },
-      next: { revalidate: 60 },
+      next: { revalidate: 600 },
     });
     if (!res.ok) return [];
     const json = await res.json();

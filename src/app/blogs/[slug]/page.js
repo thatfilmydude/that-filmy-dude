@@ -7,7 +7,7 @@ async function getPost(slug) {
   try {
     const res = await fetch(process.env.STRAPI_URL + "/api/posts?filters[slug][$eq]=" + slug + "&populate=*", {
       headers: { Authorization: "Bearer " + process.env.STRAPI_API_TOKEN },
-      cache: "no-store",
+      next: { revalidate: 600 },
     });
     if (!res.ok) return null;
     const json = await res.json();
