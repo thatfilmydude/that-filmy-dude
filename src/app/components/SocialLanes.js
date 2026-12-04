@@ -58,7 +58,7 @@ function postLabel(post) {
 // Repeat the list until it is long enough to fill a wide screen, then double it so the loop is seamless.
 function buildTrack(items) {
   let base = items.slice();
-  while (base.length < 8) base = base.concat(items);
+  while (items.length > 0 && base.length < 8) base = base.concat(items);
   return { base: base, all: base.concat(base) };
 }
 
