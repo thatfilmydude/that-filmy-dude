@@ -29,7 +29,7 @@ async function getPosts() {
   if (!token) return [];
   try {
     const url = "https://graph.instagram.com/me/media?fields=id,caption,media_type,media_url,permalink,thumbnail_url&access_token=" + token + "&limit=10";
-    const res = await fetch(url, { next: { revalidate: 60 } });
+    const res = await fetch(url, { next: { revalidate: 600 } });
     if (!res.ok) return [];
     const json = await res.json();
     return json.data || [];
@@ -58,7 +58,7 @@ function postLabel(post) {
 // Repeat the list until it is long enough to fill a wide screen, then double it so the loop is seamless.
 function buildTrack(items) {
   let base = items.slice();
-  while (base.length < 8) base = base.concat(items);
+  while (items.length > 0 && base.length < 8) base = base.concat(items);
   return { base: base, all: base.concat(base) };
 }
 

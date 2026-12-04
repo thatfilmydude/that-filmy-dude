@@ -15,7 +15,7 @@ async function getPhotos() {
   try {
     const res = await fetch(process.env.STRAPI_URL + "/api/gallery-photos?populate=*", {
       headers: { Authorization: "Bearer " + process.env.STRAPI_API_TOKEN },
-      next: { revalidate: 60 },
+      next: { revalidate: 600 },
     });
     if (!res.ok) return [];
     const json = await res.json();
